@@ -10,4 +10,5 @@
 Pynq-Z2 환경에서 구동되며  
 AXI4-Stream 인터페이스로 명령어/데이터를 송수신하는 구조입니다.  
 
+![Instruction](inst.png)
 ![다이어그램](diagram.png)
